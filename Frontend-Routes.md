@@ -10,6 +10,9 @@
 
 #### This page will general info about a logged in user's account as well as any upcoming reservations.
 
-# Individual Course Page '/'
+# Individual Course Page '/course/:id'
 
 #### This page will show general info about a particular golf course as well as any reservations that have been made here. A logged in user will also be able to make a reservation from this page.
+
+
+
